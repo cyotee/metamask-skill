@@ -1,0 +1,8 @@
+{
+  "name": "metamask",
+  "version": "0.1.0",
+  "description": "Progressive disclosure skills for MetaMask in dApp E2E testing - connection flows, networks, accounts, transactions, and token approvals",
+  "author": { "name": "cyotee" },
+  "keywords": ["playwright", "synpress", "metamask", "defi", "e2e", "testing", "web3"],
+  "license": "MIT"
+}

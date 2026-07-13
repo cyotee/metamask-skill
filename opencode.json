@@ -1,0 +1,6 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "name": "metamask",
+  "description": "Progressive disclosure skills for MetaMask in dApp E2E testing - connection flows, networks, accounts, transactions, and token approvals",
+  "version": "0.1.0"
+}
